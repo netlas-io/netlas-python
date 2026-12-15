@@ -27,7 +27,7 @@ pip install --upgrade netlas
 If you only need the CLI tool (without the SDK), use the Homebrew package manager:
 
 ``` bash
-brew tap netlas-io/netlas 
+brew tap netlas-io/netlas && brew trust netlas-io/netlas
 brew install netlas
 ```
 
